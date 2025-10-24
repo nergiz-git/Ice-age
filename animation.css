@@ -1,0 +1,169 @@
+@keyframes move1 {
+  0% {
+    left: 0;
+    top: 0;
+  }
+  25% {
+    left: 70px;
+    top: 0;
+  }
+  50% {
+    left: 140px;
+    top: 0;
+  }
+  75% {
+    left: 260px;
+    top: 0;
+  }
+  100% {
+    left: 260px;
+    top: 150px;
+  }
+}
+
+@keyframes move2 {
+  0% {
+    right: 0;
+  }
+  25% {
+    right: 70px;
+  }
+  50% {
+    right: 110px;
+  }
+  75% {
+    right: 190px;
+  }
+  100% {
+    right: 260px;
+  }
+}
+
+@keyframes move3 {
+  0% {
+    top: 0;
+  }
+  25% {
+    top: 30px;
+  }
+  50% {
+    top: 60px;
+  }
+  75% {
+    top: 90px;
+  }
+  100% {
+    top: 150px;
+  }
+}
+@keyframes move4 {
+  0% {
+    top: 0;
+  }
+  25% {
+    top: 30px;
+  }
+  50% {
+    top: 60px;
+  }
+  75% {
+    top: 90px;
+  }
+  100% {
+    top: 150px;
+  }
+}
+@keyframes move5 {
+  0% {
+    left: 0;
+    top: 0;
+  }
+  25% {
+    left: 0;
+    top: 40px;
+  }
+  50% {
+    left: 0;
+    top: 90px;
+  }
+  75% {
+    left: 0;
+    top: 150px;
+  }
+  100% {
+    left: 260px;
+    top: 150px;
+  }
+}
+
+@keyframes move6 {
+  0% {
+    bottom: 0px;
+  }
+  25% {
+    bottom: 30px;
+  }
+  50% {
+    bottom: 60px;
+  }
+  75% {
+    bottom: 90px;
+  }
+  100% {
+    bottom: 150px;
+  }
+}
+
+@keyframes move7 {
+  0% {
+    bottom: 0px;
+  }
+  25% {
+    bottom: 30px;
+  }
+  50% {
+    bottom: 60px;
+  }
+  75% {
+    bottom: 90px;
+  }
+  100% {
+    bottom: 150px;
+  }
+}
+
+@keyframes move8 {
+  0% {
+    bottom: 0px;
+  }
+  25% {
+    bottom: 30px;
+  }
+  50% {
+    bottom: 120px;
+  }
+  75% {
+    bottom: 240px;
+  }
+  100% {
+    bottom: 300px;
+  }
+}
+
+@keyframes move9 {
+  0% {
+    right: 0px;
+  }
+  25% {
+    right: 70px;
+  }
+  50% {
+    right: 110px;
+  }
+  75% {
+    right: 190px;
+  }
+  100% {
+    right: 260px;
+  }
+}
